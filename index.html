@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Atlas: un espacio local, personal y privado para registrar experiencias, reflexionar y descubrir patrones propios."
+    />
+    <title>Atlas · Tu espacio de reflexión</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <a class="skip-link" href="#main-content">Ir al contenido</a>
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navegación principal">
+        <a class="brand" href="#inicio" data-view-target="inicio" aria-label="Atlas, ir al inicio">
+          <span class="brand-mark" aria-hidden="true"><i>A</i></span>
+          <span>
+            <strong>Atlas</strong>
+            <small>Laboratorio personal</small>
+          </span>
+        </a>
+
+        <nav class="nav-list">
+          <button class="nav-link is-active" type="button" data-view="inicio" aria-current="page">
+            <span class="nav-icon" aria-hidden="true">⌂</span> Inicio
+          </button>
+          <button class="nav-link" type="button" data-view="reflexionar">
+            <span class="nav-icon" aria-hidden="true">✦</span> Reflexionar
+          </button>
+          <button class="nav-link" type="button" data-view="patrones">
+            <span class="nav-icon" aria-hidden="true">◌</span> Patrones
+          </button>
+          <button class="nav-link" type="button" data-view="mi-espacio">
+            <span class="nav-icon" aria-hidden="true">◒</span> Mi espacio
+          </button>
+          <button class="nav-link" type="button" data-view="guia">
+            <span class="nav-icon" aria-hidden="true">?</span> Guía del proyecto
+          </button>
+        </nav>
+
+        <button class="profile-shortcut" type="button" data-view-target="mi-espacio" aria-label="Personalizar mi espacio">
+          <span class="profile-avatar" data-profile-avatar aria-hidden="true">A</span>
+          <span class="profile-shortcut-copy">
+            <small data-profile-label>Haz que Atlas sea tuyo</small>
+            <strong data-profile-name>Personalizar mi espacio</strong>
+          </span>
+          <span class="profile-arrow" aria-hidden="true">→</span>
+        </button>
+
+        <div class="privacy-note">
+          <span class="privacy-spark" aria-hidden="true"></span>
+          <p><strong>Privado por defecto</strong>Tu nombre y tus reflexiones se guardan solo en este navegador.</p>
+        </div>
+      </aside>
+
+      <main id="main-content" class="main-content">
+        <section class="view is-visible" data-panel="inicio" aria-labelledby="welcome-title">
+          <header class="topbar home-topbar">
+            <div class="hero-copy motion-enter" style="--delay: 0ms">
+              <div class="eyebrow-row">
+                <p id="home-kicker" class="eyebrow">TU ESPACIO DE REFLEXIÓN</p>
+                <span class="live-status"><i aria-hidden="true"></i><span id="today-label">Hoy</span></span>
+              </div>
+              <h1 id="welcome-title">Un espacio para volver a ti.</h1>
+              <p id="home-subtitle" class="subtitle">Las pequeñas observaciones también construyen un mapa.</p>
+            </div>
+            <button class="button button-primary motion-enter" type="button" data-action="new-reflection" style="--delay: 90ms">
+              <span class="button-symbol" aria-hidden="true">+</span> Nueva reflexión
+            </button>
+          </header>
+
+          <div class="intro-card motion-enter" style="--delay: 130ms">
+            <div class="intro-copy">
+              <p class="kicker">Una pregunta mejor puede abrir un camino.</p>
+              <h2 id="home-card-title">Observa la experiencia, no te reduzcas a ella.</h2>
+              <p id="home-card-copy">
+                Atlas convierte tus momentos cotidianos en un registro de situación, pensamiento,
+                acción, resultado y aprendizaje. No puntúa tu valor ni te da un diagnóstico.
+              </p>
+              <button class="text-button icon-text" type="button" data-action="new-reflection">Empezar con un momento <span aria-hidden="true">→</span></button>
+            </div>
+
+            <div class="atlas-orbit" aria-label="Un ciclo de observación: situación, pensamiento, acción y aprendizaje">
+              <span class="orbit-dot dot-one" aria-hidden="true"></span>
+              <span class="orbit-dot dot-two" aria-hidden="true"></span>
+              <span class="orbit-dot dot-three" aria-hidden="true"></span>
+              <div class="orbit-ring orbit-ring-one" aria-hidden="true"></div>
+              <div class="orbit-ring orbit-ring-two" aria-hidden="true"></div>
+              <div class="orbit-center">
+                <span class="orbit-label">tu<br />atlas</span>
+                <strong data-profile-initial>A</strong>
+              </div>
+              <div class="orbit-step step-situation">Situación</div>
+              <div class="orbit-step step-thought">Pensamiento</div>
+              <div class="orbit-step step-action">Acción</div>
+              <div class="orbit-step step-learning">Aprendizaje</div>
+            </div>
+          </div>
+
+          <aside id="personalize-nudge" class="personalize-nudge motion-enter" style="--delay: 170ms" aria-labelledby="nudge-title">
+            <div class="nudge-orb" aria-hidden="true">✦</div>
+            <div>
+              <p class="eyebrow">Hazlo tuyo</p>
+              <h2 id="nudge-title">¿Cómo te gustaría que Atlas se dirigiera a ti?</h2>
+              <p>Elige un nombre o alias y el tono que te resulte más cómodo. Puedes cambiarlo cuando quieras.</p>
+            </div>
+            <button class="button button-secondary" type="button" data-view-target="mi-espacio">Personalizar Atlas</button>
+          </aside>
+
+          <section class="quick-actions motion-enter" aria-label="Accesos rápidos" style="--delay: 210ms">
+            <button class="quick-action" type="button" data-action="new-reflection">
+              <span class="quick-icon coral" aria-hidden="true">✦</span>
+              <span><strong>Un momento es suficiente</strong><small>Registra una experiencia sin intentar explicarlo todo.</small></span>
+              <i aria-hidden="true">→</i>
+            </button>
+            <button class="quick-action" type="button" data-view-target="patrones">
+              <span class="quick-icon mint" aria-hidden="true">◌</span>
+              <span><strong>Vuelve a tus pistas</strong><small>Mira tus observaciones sin convertirlas en etiquetas.</small></span>
+              <i aria-hidden="true">→</i>
+            </button>
+          </section>
+
+          <section class="metrics motion-enter" aria-label="Resumen de reflexiones" style="--delay: 250ms">
+            <article class="metric-card">
+              <span class="metric-icon coral" aria-hidden="true">✦</span>
+              <span class="metric-label">Reflexiones</span>
+              <strong id="metric-total">0</strong>
+              <small>registradas por ti</small>
+            </article>
+            <article class="metric-card">
+              <span class="metric-icon blue" aria-hidden="true">◌</span>
+              <span class="metric-label">Emoción más observada</span>
+              <strong id="metric-emotion">—</strong>
+              <small>sin interpretar ni juzgar</small>
+            </article>
+            <article class="metric-card">
+              <span class="metric-icon gold" aria-hidden="true">↗</span>
+              <span class="metric-label">Último aprendizaje</span>
+              <strong id="metric-learning">—</strong>
+              <small>una pista para conocerte</small>
+            </article>
+          </section>
+
+          <section class="section-block motion-enter" aria-labelledby="recent-title" style="--delay: 290ms">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Tu registro</p>
+                <h2 id="recent-title">Reflexiones recientes</h2>
+              </div>
+              <button class="text-button icon-text" type="button" data-view-target="patrones">Ver patrones <span aria-hidden="true">→</span></button>
+            </div>
+            <div id="recent-list" class="reflection-list"></div>
+          </section>
+        </section>
+
+        <section class="view" data-panel="reflexionar" aria-labelledby="reflect-title" hidden>
+          <header class="topbar compact">
+            <div class="motion-enter" style="--delay: 0ms">
+              <p id="reflect-kicker" class="eyebrow">REGISTRO GUIADO</p>
+              <h1 id="reflect-title">Dale forma a lo que viviste.</h1>
+              <p id="reflect-subtitle" class="subtitle">No necesitas escribir perfecto. Solo intenta ser honesto y específico.</p>
+            </div>
+          </header>
+
+          <ol class="reflection-steps motion-enter" aria-label="Ruta de reflexión" style="--delay: 70ms">
+            <li><span>1</span> Nombra el momento</li>
+            <li><span>2</span> Separa lo que sentiste</li>
+            <li><span>3</span> Deja una pista para volver</li>
+          </ol>
+
+          <div class="reflection-layout">
+            <form id="reflection-form" class="reflection-form motion-enter" novalidate style="--delay: 110ms">
+              <div class="form-context">
+                <span aria-hidden="true">✦</span>
+                <p><strong>Sin prisa.</strong> Una observación concreta vale más que una explicación perfecta.</p>
+              </div>
+
+              <div class="form-row form-row-two">
+                <label>
+                  Fecha
+                  <input id="entry-date" name="date" type="date" required />
+                </label>
+                <label>
+                  Emoción más presente
+                  <select id="entry-emotion" name="emotion" required>
+                    <option value="">Elige una emoción</option>
+                    <option value="Alegría">Alegría</option>
+                    <option value="Calma">Calma</option>
+                    <option value="Miedo">Miedo</option>
+                    <option value="Tristeza">Tristeza</option>
+                    <option value="Rabia">Rabia</option>
+                    <option value="Frustración">Frustración</option>
+                    <option value="Vergüenza">Vergüenza</option>
+                    <option value="Orgullo">Orgullo</option>
+                    <option value="Ansiedad">Ansiedad</option>
+                    <option value="Otra">Otra</option>
+                  </select>
+                </label>
+              </div>
+
+              <label>
+                ¿Qué ocurrió?
+                <textarea id="entry-situation" name="situation" rows="3" required placeholder="Describe un momento concreto, sin intentar explicarlo todo."></textarea>
+              </label>
+
+              <div class="intensity-field">
+                <div class="label-row">
+                  <label for="entry-intensity">Intensidad de esa emoción</label>
+                  <output id="intensity-value" for="entry-intensity">5 / 10</output>
+                </div>
+                <input id="entry-intensity" name="intensity" type="range" min="1" max="10" value="5" />
+              </div>
+
+              <label>
+                ¿Qué te dijiste o pensaste sobre ti?
+                <textarea id="entry-thought" name="thought" rows="3" placeholder="Ej.: “No soy capaz de…” o “Puedo aprender esto si…”"></textarea>
+              </label>
+
+              <label>
+                ¿Qué hiciste?
+                <textarea id="entry-action" name="action" rows="3" placeholder="La acción puede ser pequeña: hablar, evitar, pedir ayuda, descansar, intentar…"></textarea>
+              </label>
+
+              <label>
+                ¿Qué resultado tuvo?
+                <textarea id="entry-result" name="result" rows="3" placeholder="Describe lo que pasó después, incluso si quedó incompleto."></textarea>
+              </label>
+
+              <label>
+                ¿Qué aprendiste sobre ti? <span class="required">*</span>
+                <textarea id="entry-learning" name="learning" rows="3" required placeholder="Una observación, no una sentencia. Ej.: “Me cuesta pedir ayuda cuando temo decepcionar.”"></textarea>
+              </label>
+
+              <label>
+                Si quieres, nombra una capacidad, valor, límite o necesidad que notaste
+                <input id="entry-discovery" name="discovery" type="text" maxlength="100" placeholder="Ej.: Necesito más tiempo para procesar las críticas." />
+              </label>
+
+              <p id="form-error" class="form-error" role="alert" hidden></p>
+              <div class="form-actions">
+                <button class="button button-primary" type="submit">Guardar reflexión <span aria-hidden="true">→</span></button>
+                <button class="button button-secondary" type="reset">Limpiar</button>
+              </div>
+            </form>
+
+            <aside class="reflection-aside motion-enter" style="--delay: 170ms">
+              <div class="aside-orbit" aria-hidden="true"><i></i><i></i><span>·</span></div>
+              <p class="eyebrow">Marco provisional</p>
+              <h2>La reflexión no necesita una respuesta rápida.</h2>
+              <p>
+                Esta primera versión sirve para observar conexiones entre experiencias y respuestas.
+                Esas conexiones son hipótesis para explorar, no verdades sobre quién eres.
+              </p>
+              <ul class="check-list">
+                <li>Describe un hecho antes de evaluarte.</li>
+                <li>Diferencia emoción, pensamiento y acción.</li>
+                <li>Busca aprendizaje, no perfección.</li>
+              </ul>
+            </aside>
+          </div>
+        </section>
+
+        <section class="view" data-panel="patrones" aria-labelledby="patterns-title" hidden>
+          <header class="topbar compact">
+            <div class="motion-enter" style="--delay: 0ms">
+              <p class="eyebrow">OBSERVACIÓN, NO DIAGNÓSTICO</p>
+              <h1 id="patterns-title">Patrones que vale la pena mirar.</h1>
+              <p id="patterns-subtitle" class="subtitle">Los datos son tuyos. Atlas muestra frecuencias; tú decides qué significan.</p>
+            </div>
+            <button id="export-data" class="button button-secondary motion-enter" type="button" style="--delay: 80ms">Exportar mis datos</button>
+          </header>
+
+          <div class="pattern-reminder motion-enter" style="--delay: 100ms">
+            <span aria-hidden="true">◌</span>
+            <p><strong>Mira con curiosidad.</strong> Una frecuencia describe tu registro; no define quién eres.</p>
+          </div>
+
+          <div class="patterns-grid">
+            <article class="pattern-card wide motion-enter" style="--delay: 140ms">
+              <div class="section-heading">
+                <div>
+                  <p class="eyebrow">Frecuencia emocional</p>
+                  <h2>Lo que aparece en tu registro</h2>
+                </div>
+                <label class="inline-select">
+                  Filtrar por emoción
+                  <select id="pattern-filter">
+                    <option value="Todas">Todas</option>
+                  </select>
+                </label>
+              </div>
+              <div id="emotion-bars" class="emotion-bars" aria-live="polite"></div>
+            </article>
+
+            <article class="pattern-card motion-enter" style="--delay: 180ms">
+              <p class="eyebrow">Descubrimientos nombrados</p>
+              <h2>Pistas que dejaste</h2>
+              <ul id="discovery-list" class="discovery-list"></ul>
+            </article>
+
+            <article class="pattern-card pattern-prompt-card motion-enter" style="--delay: 220ms">
+              <span class="prompt-orbit" aria-hidden="true">✦</span>
+              <p class="eyebrow">Siguiente paso útil</p>
+              <h2>Vuelve a una experiencia</h2>
+              <p id="pattern-prompt" class="prompt-text">Cuando registres algunas reflexiones, aquí aparecerá una pregunta para seguir observando.</p>
+              <button class="text-button icon-text" type="button" data-action="new-reflection">Registrar una reflexión <span aria-hidden="true">→</span></button>
+            </article>
+          </div>
+
+          <section class="section-block records-block motion-enter" aria-labelledby="records-title" style="--delay: 260ms">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Todo tu registro</p>
+                <h2 id="records-title">Reflexiones guardadas</h2>
+              </div>
+              <button id="clear-data" class="text-button danger" type="button">Borrar todos mis datos</button>
+            </div>
+            <div id="all-records" class="reflection-list"></div>
+          </section>
+        </section>
+
+        <section class="view" data-panel="mi-espacio" aria-labelledby="profile-title" hidden>
+          <header class="topbar compact">
+            <div class="motion-enter" style="--delay: 0ms">
+              <p class="eyebrow">PERSONALIZA TU ATLAS</p>
+              <h1 id="profile-title">Que este espacio suene a ti.</h1>
+              <p class="subtitle">Elige cómo quieres que Atlas te acompañe. Puedes usar tu nombre, un alias o no usar ninguno.</p>
+            </div>
+          </header>
+
+          <div class="profile-layout">
+            <form id="personalization-form" class="profile-form motion-enter" style="--delay: 80ms">
+              <div class="profile-form-heading">
+                <span class="profile-preview-avatar" data-profile-preview-avatar aria-hidden="true">A</span>
+                <div>
+                  <p class="eyebrow">Tu presencia en Atlas</p>
+                  <h2>Un lugar que te reconozca sin definirte.</h2>
+                </div>
+              </div>
+
+              <label>
+                ¿Cómo quieres que Atlas te llame?
+                <input id="profile-name" name="name" type="text" maxlength="32" autocomplete="nickname" autocapitalize="words" placeholder="Tu nombre o un alias" aria-describedby="profile-name-help" />
+                <small id="profile-name-help">Es opcional y se queda solo en este navegador.</small>
+              </label>
+
+              <label>
+                Tono de acompañamiento
+                <select id="profile-tone" name="tone">
+                  <option value="cercano">Cercano y cálido</option>
+                  <option value="sereno">Sereno y pausado</option>
+                  <option value="directo">Claro y directo</option>
+                </select>
+              </label>
+
+              <label>
+                Movimiento en la interfaz
+                <select id="profile-motion" name="motion">
+                  <option value="system">Seguir la preferencia de mi dispositivo</option>
+                  <option value="reduce">Reducir movimiento</option>
+                </select>
+                <small>Atlas mantiene el movimiento sutil y lo reduce cuando tu dispositivo lo indica.</small>
+              </label>
+
+              <div class="profile-preview" aria-live="polite">
+                <span class="preview-spark" aria-hidden="true">✦</span>
+                <div>
+                  <small>Vista previa</small>
+                  <p id="profile-preview-greeting">Un espacio para volver a ti.</p>
+                </div>
+              </div>
+
+              <div class="form-actions profile-actions">
+                <button class="button button-primary" type="submit">Guardar mi espacio <span aria-hidden="true">→</span></button>
+                <button class="button button-secondary" type="reset">Deshacer cambios</button>
+              </div>
+              <button id="clear-personalization" class="text-button subtle-danger" type="button">Quitar mi nombre y preferencias</button>
+            </form>
+
+            <aside class="profile-aside motion-enter" style="--delay: 140ms">
+              <div class="profile-aside-orb" aria-hidden="true"><span></span></div>
+              <p class="eyebrow">Tu control permanece contigo</p>
+              <h2>Personal, pero privado.</h2>
+              <p>Atlas no crea una cuenta, no transmite tu nombre y no utiliza esta preferencia para clasificarte.</p>
+              <ul class="check-list">
+                <li>Puedes usar un alias o dejar el campo vacío.</li>
+                <li>Cambiar el tono no altera tus reflexiones.</li>
+                <li>Reducir movimiento no cambia el contenido.</li>
+              </ul>
+            </aside>
+          </div>
+
+          <section class="local-control motion-enter" aria-labelledby="local-control-title" style="--delay: 190ms">
+            <span class="local-control-icon" aria-hidden="true">⌁</span>
+            <div>
+              <p class="eyebrow">Datos locales</p>
+              <h2 id="local-control-title">Tu Atlas vive en este dispositivo.</h2>
+              <p>Tu personalización se exporta junto a tus reflexiones y puedes quitarla sin borrar tu registro.</p>
+            </div>
+          </section>
+        </section>
+
+        <section class="view" data-panel="guia" aria-labelledby="guide-title" hidden>
+          <header class="topbar compact">
+            <div class="motion-enter" style="--delay: 0ms">
+              <p class="eyebrow">ATLAS · VERSIÓN 0.2</p>
+              <h1 id="guide-title">Un proyecto que aprende contigo.</h1>
+              <p class="subtitle">Esta interfaz es una base viva, no una promesa de cambio psicológico.</p>
+            </div>
+          </header>
+
+          <div class="guide-grid">
+            <article class="guide-card mission-card motion-enter" style="--delay: 80ms">
+              <p class="eyebrow">Misión</p>
+              <h2>Ayudar a las personas a comprenderse antes de intentar cambiarse.</h2>
+              <p>Atlas acompaña la reflexión. No determina cuánto vale alguien, ni reemplaza el apoyo profesional.</p>
+            </article>
+            <article class="guide-card motion-enter" style="--delay: 120ms">
+              <p class="eyebrow">Regla de producto</p>
+              <h2>Primero el concepto; luego la función.</h2>
+              <p>Cada nueva función debe poder explicar qué necesidad humana aborda, en qué evidencia se basa y cuál es su límite.</p>
+            </article>
+            <article class="guide-card motion-enter" style="--delay: 160ms">
+              <p class="eyebrow">Lo que ya existe</p>
+              <h2>Un ciclo de reflexión personal.</h2>
+              <p>Registrar, revisar y observar patrones de experiencias propias en un espacio local que se adapta a su persona.</p>
+            </article>
+            <article class="guide-card motion-enter" style="--delay: 200ms">
+              <p class="eyebrow">Lo que no hace</p>
+              <h2>No califica tu autoestima.</h2>
+              <p>No usa diagnósticos, perfiles ocultos, recomendaciones automáticas ni comunicación persuasiva basada en vulnerabilidad.</p>
+            </article>
+          </div>
+
+          <section class="next-steps motion-enter" style="--delay: 240ms">
+            <p class="eyebrow">Próxima sesión de proyecto</p>
+            <h2>Convierte cada capítulo en una decisión trazable.</h2>
+            <ol>
+              <li>Escribe el concepto con tus propias palabras.</li>
+              <li>Separa lo que dijo el autor de tu interpretación.</li>
+              <li>Formula una pregunta que una persona pueda explorar.</li>
+              <li>Decide si merece una función, una prueba o ninguna de las dos.</li>
+            </ol>
+            <p>La guía completa está en <code>PRODUCTO.md</code> dentro del proyecto.</p>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <script src="app.js"></script>
+  </body>
+</html>
